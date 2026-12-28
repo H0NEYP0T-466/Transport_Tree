@@ -1,23 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Transport Tree</title><desc id="desc">An orange commuter train glides along an elevated track while a city bus travels below through a warmly lit urban skyline, evoking the public transit system simulation.</desc>
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fbe4aa"/><stop offset=".54" stop-color="#e5b88b"/><stop offset="1" stop-color="#9c999b"/></linearGradient>
-<linearGradient id="train" x2="0" y2="1"><stop stop-color="#fff4d2"/><stop offset=".5" stop-color="#e6bc72"/><stop offset=".52" stop-color="#ed934b"/><stop offset="1" stop-color="#bc6538"/></linearGradient>
-<linearGradient id="bus" x2="0" y2="1"><stop stop-color="#cedecc"/><stop offset=".5" stop-color="#6b9e8b"/><stop offset="1" stop-color="#3e746c"/></linearGradient>
-<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#34556c"/><stop offset="1" stop-color="#6b9295"/></linearGradient>
-<linearGradient id="fade"><stop stop-color="#f8e6c3"/><stop offset=".65" stop-color="#f8e6c3" stop-opacity=".95"/><stop offset="1" stop-color="#f8e6c3" stop-opacity="0"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="18" fill="url(#sky)"/><circle cx="1015" cy="98" r="64" fill="#fff3c5" opacity=".8"/>
-<g fill="#858d91" opacity=".75"><path d="M480 190V104h68v86h24V83h44v107h25V116h42v74h38V59h49v131h24v-84h68v84h28V84h45v106h24v-61h57v61h32V74h44v116h30v-54h52v54Z"/></g>
-<g fill="#697d83" opacity=".8"><path d="M557 246V170h66v76h37v-92h43v92h42v-73h65v73h34v-92h54v92h35v-52h42v52h33v-66h72v66h27v-83h53v83h40v-56h48v56Z"/></g>
-<g stroke="#435c64" stroke-width="3" opacity=".8"><path d="M575 176v122M782 176v122M987 176v122M1148 176v122"/><path d="M560 194h42M761 194h42M966 194h42M1128 194h42"/></g>
-<path d="M508 161H1200V185H508Z" fill="#3d5863"/><path d="M508 163H1200" stroke="#dfc9a6" stroke-width="7"/><path d="M500 187H1200" stroke="#233b49" stroke-width="3"/>
-<g transform="translate(610 85)" stroke="#825533" stroke-width="2">
-<path d="M0 67V24Q0 8 20 5H493Q527 6 548 24L566 55V67Z" fill="url(#train)"/><path d="M0 46H556" stroke="#ae613b" stroke-width="5"/>
-<g fill="url(#glass)" stroke="#f7d4a4" stroke-width="2"><rect x="20" y="17" width="57" height="25" rx="3"/><rect x="85" y="17" width="57" height="25" rx="3"/><rect x="150" y="17" width="57" height="25" rx="3"/><rect x="225" y="17" width="57" height="25" rx="3"/><rect x="290" y="17" width="57" height="25" rx="3"/><rect x="355" y="17" width="57" height="25" rx="3"/><rect x="430" y="17" width="57" height="25" rx="3"/><path d="M499 19Q525 20 539 33L547 41H499Z"/></g>
-<path d="M213 8v58M420 8v58" stroke="#855f43" stroke-width="5"/><path d="M554 52h9" stroke="#ffedb4" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Transport Tree</title><desc>A schematic transit map links Metro Bus, Speedo Bus and Orange Train.</desc>
+<path fill="#fff8ed" d="M0 0h1200v300H0z"/>
+<text x="43" y="139" fill="#182b45" font-family="Arial,sans-serif" font-size="78" font-weight="bold" letter-spacing="-4">Transport Tree</text>
+<text x="48" y="200" fill="#182b45" font-family="Arial,sans-serif" font-size="32">Routes, stations and tickets</text>
+<g stroke-width="15" fill="none">
+<path stroke="#c52c43" d="M646 52h189l98 98h221"/>
+<path stroke="#046480" d="M646 249h126l197-197h185"/>
+<path stroke="#e9740a" d="M646 150h287l99 99h122"/>
 </g>
-<path d="M0 276L1200 244V320H0Z" fill="#536166"/><path d="M560 299L1200 270" stroke="#dfd3ae" stroke-width="3" stroke-dasharray="35 24"/>
-<g transform="translate(700 224)"><ellipse cx="157" cy="77" rx="158" ry="12" fill="#263a42" opacity=".4"/><path d="M0 56V17Q5 2 23 0H252Q284 0 303 21L317 57V68H0Z" fill="url(#bus)" stroke="#2b5357" stroke-width="2"/><path d="M10 17H277L301 44H10Z" fill="url(#glass)" stroke="#bed8d9" stroke-width="2"/><path d="M55 15V44M106 15V44M157 15V44M208 15V44M259 15V44" stroke="#c2d7cc" stroke-width="4"/><path d="M0 51H312" stroke="#d9ebd7" stroke-width="4"/><g fill="#25383c" stroke="#b3c7c6" stroke-width="2"><circle cx="56" cy="67" r="16"/><circle cx="257" cy="67" r="16"/></g><circle cx="56" cy="67" r="6" fill="#a1b8b4"/><circle cx="257" cy="67" r="6" fill="#a1b8b4"/></g>
-<path d="M0 0H653V320H0Z" fill="url(#fade)"/><text x="57" y="140" font-family="Georgia,serif" font-size="73" font-weight="bold" fill="#263944">Transport</text><text x="57" y="218" font-family="Georgia,serif" font-size="81" font-weight="bold" fill="#b05b35">Tree</text><text x="61" y="262" font-family="Arial,sans-serif" font-size="25" fill="#334f53">Explore urban public transport in C++.</text>
-</svg>
+<g fill="white" stroke="#19283b" stroke-width="5">
+<circle cx="646" cy="52" r="12"/><circle cx="646" cy="150" r="12"/><circle cx="646" cy="249" r="12"/>
+<circle cx="902" cy="119" r="15"/><circle cx="871" cy="150" r="15"/><circle cx="933" cy="150" r="15"/>
+<circle cx="1154" cy="150" r="12"/><circle cx="1154" cy="52" r="12"/><circle cx="1154" cy="249" r="12"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#182b45">
+<text x="669" y="94">Metro Bus</text><text x="995" y="93">Speedo Bus</text><text x="833" y="274">Orange Train</text>
+</g></svg>
