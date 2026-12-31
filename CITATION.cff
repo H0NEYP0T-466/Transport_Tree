@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use Transport_Tree, please cite this repository and record the commit you used.
+title: Transport_Tree
+authors:
+- given-names: Muhammad
+  family-names: Fezan
+  website: https://github.com/H0NEYP0T-466
+repository-code: https://github.com/H0NEYP0T-466/Transport_Tree
+type: software
+license: MIT
